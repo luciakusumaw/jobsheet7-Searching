@@ -48,4 +48,19 @@ public class SearchStudents {
             System.out.println("Data " + x + " is not found");
         }
     }
+
+    public int findBinarySearch(int cari, int left, int right) {
+        int mid;
+        if (right >= left) {
+            mid = (left + right) / 2;
+            if (cari == listStd[mid].nim) {
+                return (mid);
+            } else if (listStd[mid].nim > cari) {
+                return findBinarySearch(cari, left, mid - 1);
+            } else {
+                return findBinarySearch(cari, mid + 1, right);
+            }
+        }
+        return -1;
+    }
 }

@@ -31,6 +31,11 @@ public class StudentsMain {
         int position = data.findSeqSearch(search);
         data.showPosition(search, position);
         data.showData(search, position);
+
+        System.out.println("Using Binary Search");
+        int positionBin = data.findBinarySearch(search, 0, amountStudent - 1);
+        data.showPosition(search, positionBin);
+        data.showData(search, positionBin);
     }
 
 }
